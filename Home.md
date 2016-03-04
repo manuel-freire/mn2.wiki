@@ -2,6 +2,8 @@
 
 ManyNets started out as a project in May 2009, in the HCIL at the University of Maryland. The project's academic website is at http://www.cs.umd.edu/hcil/manynets/ - you can find publications and demo videos there. This website hosts the project's source code and documentation, in the form of a wiki.
 
+![logos of hcil and mn](https://cloud.githubusercontent.com/assets/2271676/13521157/d964891a-e1e6-11e5-9cea-e02d58d9aa8e.png)
+
 # Index
 
 * ManyNets: the software
